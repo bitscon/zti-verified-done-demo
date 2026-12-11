@@ -88,9 +88,9 @@ The sample code is free to copy. The `zti` client is the open client layer
 of ZTI, MIT licensed at [bitscon/zti-cli](https://github.com/bitscon/zti-cli)
 and published on PyPI as `zti-cli`; the check installs it pinned by version
 and artifact hash, from outside the tree under test.
-The plane it reports to is ZTI Core, which is complete and in early access:
-every install includes a free 30-day trial with full functionality,
-individual use is free, and organizations license it per year with pricing
+The plane it reports to is ZTI Core, which is in early access by waitlist:
+the next release ships with signed receipts, and trials and free individual
+keys open with it. Organizations will license it per year; pricing is
 announced at launch. Contact
 [licensing@zerotrustintelligence.io](mailto:licensing@zerotrustintelligence.io)
 or see [zerotrustintelligence.io](https://zerotrustintelligence.io); it runs
